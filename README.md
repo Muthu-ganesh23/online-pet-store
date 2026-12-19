@@ -1,0 +1,1 @@
+An Online Pet Store is a web-based application where users can explore and purchase pet products like food, toys, accessories, and grooming items. It provides a simple and user-friendly shopping experience for pet lovers.
